@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Round {
+  id             String    @id @default(uuid())
+  roundNumber    Int       @unique @default(autoincrement())
+  phase          String    // BETTING | RUNNING | CRASHED
+  serverSeed     String?
+  serverSeedHash String
+  crashPoint     Int       // multiplicador * 100 (ex: 150 = 1.50x)
+  bettingEndsAt  DateTime
+  startedAt      DateTime?
+  crashedAt      DateTime?
+  createdAt      DateTime  @default(now())
+  bets           Bet[]
+}
+
+model Bet {
+  id                String   @id @default(uuid())
+  roundId           String
+  playerId          String
+  playerUsername    String
+  amount            BigInt
+  status            String   // PENDING_WALLET | ACTIVE | CASHED_OUT | LOST | CANCELLED
+  cashoutMultiplier Int?
+  payout            BigInt?
+  createdAt         DateTime @default(now())
+  round             Round    @relation(fields: [roundId], references: [id])
+
+  @@unique([roundId, playerId])
+}

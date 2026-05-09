@@ -9,11 +9,10 @@ node_modules/
 dist/
 tsconfig.tsbuildinfo
 
-# Bun
-bun.lockb
-
 # OS
 .DS_Store
 
 # Logs
 *.log
+
+/generated/prisma

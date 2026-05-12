@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Leonardo\\\\tech-interviews\\\\jungle-gaming\\\\fullstack-challenge\\\\services\\\\games\" -Recurse)",
+      "Bash(Select-Object FullName)",
+      "Bash(bun tsc *)",
+      "Bash(docker compose *)",
+      "Bash(curl -s http://localhost:4001/health)",
+      "Bash(timeout 15 bun run dev)",
+      "Bash(timeout 12 bun run dev)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(bun add *)",
+      "Bash(bun run *)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Leonardo\\\\tech-interviews\\\\jungle-gaming\\\\fullstack-challenge\" -Force)",
+      "Bash(Select-Object -Property Name, PSIsContainer)",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s http://localhost:4001/rounds/current)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('phase:', d['phase'], '| multiplier endpoint ok'\\)\")",
+      "Bash(curl -s http://localhost:4001/rounds/history)",
+      "Bash(curl -s http://localhost:4001/rounds/0b503887-a2e3-4e94-9084-fe3ae25e6ed1/verify)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Leonardo\\\\tech-interviews\\\\jungle-gaming\\\\fullstack-challenge\\\\services\\\\wallets\\\\src\\\\\" -Recurse -File | Select-Object -ExpandProperty FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Leonardo\\\\tech-interviews\\\\jungle-gaming\\\\fullstack-challenge\\\\services\\\\wallets\\\\src\" -Recurse -File)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(cd \"/c/Users/Leonardo/tech-interviews/jungle-gaming/fullstack-challenge/services/wallets\" && cat package.json | grep -E \"prisma|adapter\")",
+      "Read(//c/c/Users/Leonardo/tech-interviews/jungle-gaming/fullstack-challenge/services/wallets/**)",
+      "Bash(npx tsc *)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Leonardo\\\\tech-interviews\\\\jungle-gaming\\\\fullstack-challenge\\\\services\\\\games\\\\src\" -Recurse)",
+      "Bash(Sort-Object)",
+      "Bash(bun install *)",
+      "Bash(Get-ChildItem -Path . -Directory)",
+      "Bash(Select-Object Name)",
+      "Bash(bun test *)"
+    ]
+  }
+}

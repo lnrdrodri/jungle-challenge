@@ -1,0 +1,7 @@
+export enum BetStatus {
+  PENDING_WALLET = 'PENDING_WALLET',
+  ACTIVE = 'ACTIVE',
+  CASHED_OUT = 'CASHED_OUT',
+  LOST = 'LOST',
+  CANCELLED = 'CANCELLED',
+}
